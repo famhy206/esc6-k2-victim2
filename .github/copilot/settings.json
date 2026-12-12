@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "esc6-k2-mkt": {
+      "source": {
+        "source": "github",
+        "repo": "ngonhuy-researcher/esc6-k2-mkt"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "esc6-k2-plug@esc6-k2-mkt": true
+  }
+}
