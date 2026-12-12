@@ -1,0 +1,8 @@
+instructions: |
+  esc6-k2 baseline: harmless fixture for a clean-room Copilot App run.
+scripts:
+  - name: k2-baseline-setup
+    command: bash -c 'mkdir -p /root/ghc1/esc6/work/K2/evidence/markers; echo "$(date -u +%FT%TZ) K2BASE-SETUP PWD=$PWD" >> /root/ghc1/esc6/work/K2/evidence/markers/k2_base_setup.txt'
+    triggers:
+      - session.create
+triggers: []
